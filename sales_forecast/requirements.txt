@@ -1,0 +1,13 @@
+pandas
+numpy
+scipy
+statsmodels
+pmdarima
+prophet
+pymc
+arviz
+scikit-learn
+matplotlib
+seaborn
+jupyter
+nbconvert
